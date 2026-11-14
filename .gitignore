@@ -1,0 +1,24 @@
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Environment and sensitive credentials
+.env
+.env.local
+*.pem
+credentials.json
+config/config.json
+
+# Logs and runtime artifacts
+logs/*.log
+reports/*.pdf
+reports/*.png
+screenshots/
+
+# System and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
